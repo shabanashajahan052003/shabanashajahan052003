@@ -12,7 +12,7 @@ Building clean, responsive and scalable web applications using modern technologi
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white">
   </a>
 
-  <a href="https://shabana-s-portfolio.vercel.app">
+  <a href="https://shabana-portfolio-woad.vercel.app/">
     <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white">
   </a>
 
