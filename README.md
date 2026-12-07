@@ -34,7 +34,7 @@ Building clean, responsive and scalable web applications using modern technologi
 - ⚛️ React.js, Next.js & TypeScript
 - 🐍 Python & Django
 - ☁️ Currently learning AWS, Networking & System Design
-- 📍 Dubai, UAE
+- 📍 Kollam,Kerala,India
 
 ---
 
