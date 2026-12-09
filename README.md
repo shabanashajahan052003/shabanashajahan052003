@@ -128,7 +128,7 @@ Complaint management web application.
     <img src="https://img.shields.io/badge/Gmail-Email-red?style=for-the-badge&logo=gmail" alt="Email"/>
   </a>
 
-  <a href="https://shabana-s-portfolio.vercel.app" target="_blank">
+  <a href="https://shabana-portfolio-woad.vercel.app/" target="_blank">
     <img src="https://img.shields.io/badge/Portfolio-Visit-black?style=for-the-badge&logo=vercel" alt="Portfolio"/>
   </a>
 
